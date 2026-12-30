@@ -63,3 +63,8 @@ No original master may be cropped, resized, recompressed, recoloured, filtered, 
 7. [Deployment](./docs/DEPLOYMENT.md)
 8. [QA checklist](./docs/QA-CHECKLIST.md)
 9. [Changelog](./docs/CHANGELOG.md)
+
+
+## Deferred Stage 2 prompt
+
+The later AI must use [`docs/IMAGE-DELIVERY-REPAIR-PROMPT.md`](./docs/IMAGE-DELIVERY-REPAIR-PROMPT.md) only after Stage 1 baseline recovery has been completed and accepted by the owner. Do not execute that prompt as part of the initial takeover.
