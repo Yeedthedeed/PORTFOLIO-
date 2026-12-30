@@ -98,3 +98,8 @@ Original masters are immutable. No deployment or hosting changes without explici
 ## First response to the owner
 
 Confirm that you understand the assignment is **baseline recovery only**. State that you will not fix the image issue in this stage. Then begin source and environment recovery, and report evidence rather than assumptions.
+
+
+## Deferred Stage 2 prompt
+
+The later AI must use [`docs/IMAGE-DELIVERY-REPAIR-PROMPT.md`](./docs/IMAGE-DELIVERY-REPAIR-PROMPT.md) only after Stage 1 baseline recovery has been completed and accepted by the owner. Do not execute that prompt as part of the initial takeover.
