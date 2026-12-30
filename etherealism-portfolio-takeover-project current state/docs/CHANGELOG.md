@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 30 December 2026 — Handover sequencing corrected
+- Reframed the incoming model's first task as complete current-state website recovery and reproducibility.
+- Explicitly deferred the known image-quality/original-delivery issue to a subsequent AI after owner acceptance of the recovered baseline.
+- Added strict Stage 1 exclusions: no image-pipeline changes, optimisation, redesign, refactor, derivative generation or deployment.
+- Updated README, master handoff, continuation brief, current-state addendum, handover status, project state and QA checklist.
+- No application source, manifests, original media or deployment configuration changed.
+
+## 30 December 2026 — Earlier handover documentation updates
+The following historical notes are retained for traceability. Current sequencing is defined by the top-level current-state documents and addendum.
+
+
 ## 30 December 2026 — Current takeover snapshot and image incident reopened
 - Added the current takeover project snapshot under `etherealism-portfolio-takeover-project current state/` on GitHub `main`.
 - Added `docs/CURRENT-STATE-ADDENDUM-2026-12-30.md` to identify the current source folder, owner-supplied website URL, prior verification baselines and handover boundaries.
