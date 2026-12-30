@@ -1,4 +1,37 @@
-# HANDOVER STATUS — current snapshot
+# HANDOVER STATUS — TWO-STAGE TAKEOVER
+**30 December 2026 · Current app root:** `etherealism-portfolio-takeover-project current state/`
+**Owner-supplied current website:** https://etherealism.deed.page/
+
+## Sequencing — supersedes older task-priority wording
+
+1. **FIRST incoming AI: recover and verify the entire current functioning website.** No image fix, optimisation, redesign, refactor or deployment.
+2. **Later AI, after owner accepts Stage 1:** receive separate image-quality/original-delivery repair prompt and work from the accepted baseline.
+
+## Current status
+
+| Area | Status |
+|---|---|
+| Repository | `Yeedthedeed/PORTFOLIO-`, `main` |
+| App root | Current takeover folder |
+| Live reference | https://etherealism.deed.page/ |
+| Website | Final-stage stabilisation |
+| First incoming task | Full baseline recovery and reproducibility |
+| Known image issue | OPEN · DEFERRED until baseline accepted |
+| Original media | Repository-root masters; immutable |
+| Deployment | No changes without owner approval |
+
+## Stage 1 deliverables
+
+Exact commit and source state; dependency/environment inventory; install/typecheck/build logs; output count/size/hash; local running build; full feature/page/interaction review; responsive evidence; console/runtime/network observations; local-vs-live comparison; reproducible launch instructions; list of known issues and unverified behaviour; owner acceptance checkpoint.
+
+## Deferred Stage 2 issue
+
+Owner reports that some images appear low-resolution and album/full-view original loading is slow. Root cause is unknown. Do not touch the media resolver, image components, manifests, preview mappings, original files, CDN or host settings during Stage 1. The later repair agent must compare browser-delivered assets to exact repository masters and prove the root cause.
+
+## Invariants
+
+Preserve the visual identity, content, original media, manifests, IDs, order, album relationships, sphere/ribbon geometry, one audio engine, one background system and single-file build contract. Do not deploy.
+
 **30 December 2026 · Current takeover folder:** `etherealism-portfolio-takeover-project current state/`
 **Current owner-supplied working URL:** https://etherealism.deed.page/
 
