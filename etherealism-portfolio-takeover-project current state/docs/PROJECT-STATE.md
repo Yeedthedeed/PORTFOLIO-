@@ -1,4 +1,46 @@
-# PROJECT STATE — HANDOVER SNAPSHOT
+# PROJECT STATE — CURRENT TAKEOVER SNAPSHOT
+**Date:** 30 December 2026  
+**Repository:** `Yeedthedeed/PORTFOLIO-` · `main`  
+**Current app folder/root:** `etherealism-portfolio-takeover-project current state/`  
+**Owner-supplied working URL:** https://etherealism.deed.page/
+
+## Source and project location
+
+The current takeover snapshot, application source, configuration and documentation are in this folder. Original media masters remain in repository-root media folders. The older `salim-bakhouch-portfolio- code _handoff Latest version/` and previous-version folder are historical, not the starting point for new work.
+
+## Current status
+
+| Field | Value / status |
+|---|---|
+| Application | React 19 / TypeScript / Vite / Tailwind / Framer Motion / Lenis |
+| Production output | One self-contained `dist/index.html` (prior build contract) |
+| Recorded build | 2,485,270 bytes · SHA-256 `b68154aa70ae03c6dbaed71875ff3b49b72088f3e8d9d4b404fdc26b904ca1fb` — historical baseline; re-run |
+| Typecheck/build | Prior handoff says clean/pass; re-run in actual checkout |
+| Current live reference | https://etherealism.deed.page/ (owner supplied 30 Dec 2026) |
+| Main unresolved issue | **P0: image quality and original full-view delivery; owner reports recurring symptoms; root cause not established** |
+| Deployment | Prior project records document deed.page publication. No deployment in this handover update. |
+| Original media | Immutable masters in repository-root media folders |
+
+## Content inventory (prior documented counts)
+
+81 photographs · 16 albums · 10 collections · 4 nested albums · 36 sphere entries · 122 film stills (29 / 50 / 43) · 203 baked previews. Reconcile against actual manifests if a content change is proposed.
+
+## Existing image-delivery implementation
+
+The source includes a shared resolver/scheduler in `src/utils/media.ts`, preview layers, priority tiers, request deduplication, predictive preloading, decode readiness, bounded caches, retries and parallel byte-range assembly for selected master requests.
+
+These are source-level implementation facts only. The owner reports the image issue still occurs. Do not describe the pipeline as fixed or quality-verified until original identity, browser-delivered dimensions, visual fidelity, full-view behaviour and cache/request reuse have been tested.
+
+## Approved direction and invariants
+
+One deep-blue environment · silver/pearl type · restrained orange counterlight · Optical Aperture · 36-image sphere · three film ribbons. Preserve original media, manifests, IDs, URLs, order, album relationships, sphere/ribbon geometry, one audio engine, one background system, motion tokens and single-file build.
+
+No derivatives, WebP/AVIF conversion, recompression, cropping, resizing, regeneration, duplicate masters, third-party image service or hosting changes without explicit owner approval.
+
+## Immediate next action
+
+Follow `docs/CURRENT-STATE-ADDENDUM-2026-12-30.md`: reproduce the reported defect, inspect actual browser requests/responses and compare selected delivered files to repository masters. Implement only after the root cause is evidenced. Update QA and changelog with exact results; do not deploy without owner approval.
+
 
 **Snapshot:** 30 December 2026. **Authoritative source:** this workspace.
 **GitHub:** `Yeedthedeed/PORTFOLIO-` · `main` @ `c1f0e4740b224cde2b9a638c9bbbb4ef39c8bde4` (behind this workspace).
