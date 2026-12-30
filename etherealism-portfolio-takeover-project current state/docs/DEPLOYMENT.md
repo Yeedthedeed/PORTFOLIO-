@@ -1,4 +1,43 @@
-# DEPLOYMENT — LIVE SITE, STATE, PROCEDURE
+# DEPLOYMENT — CURRENT URL AND RELEASE BOUNDARIES
+
+## Current website reference
+
+The owner supplied **https://etherealism.deed.page/** as the current working portfolio URL on 30 December 2026.
+
+Prior project records document publication to deed.page slug `etherealism` on 30 December, including a reported build identity of 2,485,270 bytes and SHA-256 `b68154aa70ae03c6dbaed71875ff3b49b72088f3e8d9d4b404fdc26b904ca1fb`. Those are recorded historical facts, not a fresh deployment verification performed by this documentation update.
+
+Older URLs:
+- `https://etherealism-final.deed.page/` — older review build per project records.
+- `https://01a21e7f-b28e-7a14-aaef-c9eb810d445e.arena.site/` — earlier Arena snapshot.
+
+Do not substitute these older URLs for the owner-supplied current reference.
+
+## Current source folder
+
+Run commands from `etherealism-portfolio-takeover-project current state/`, not repository root.
+
+```bash
+npm ci
+npx tsc --noEmit
+npm run build
+```
+
+Prior build baseline: exactly one `dist/index.html`, 2,485,270 bytes, SHA-256 `b68154aa70ae03c6dbaed71875ff3b49b72088f3e8d9d4b404fdc26b904ca1fb`. Reproduce and record actual results before release.
+
+## Deployment boundary
+
+**No deployment or hosting configuration change is authorised by this handover update.** The immediate task is diagnosis of the image-quality/original-delivery incident. Obtain explicit owner approval before publishing a corrected build, changing the slug/domain/canonical metadata or modifying hosting settings.
+
+Prior docs mention a deed.page token at `~/.config/deed-page/token`. Treat credentials as private, never print or commit them, and do not assume they are available in a new workspace.
+
+## GitHub
+
+Current takeover source and docs are committed under this folder on `main`. Do not copy changes into the historical source folder unless the owner explicitly asks for a separate backport. Never force-push or overwrite newer work. Fetch the current branch head before making commits.
+
+## Image delivery release gate
+
+Do not deploy an image fix until QA verifies correct original-master mapping, delivered dimensions and visual fidelity, full-view loading, cache reuse, no unnecessary duplicate requests, cold/warm cache behaviour and no regressions. See `docs/CURRENT-STATE-ADDENDUM-2026-12-30.md`.
+
 
 ## Live site (verified 30 December 2026)
 
