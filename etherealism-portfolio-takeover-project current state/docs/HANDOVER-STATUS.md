@@ -1,4 +1,41 @@
-# HANDOVER STATUS — one-page snapshot
+# HANDOVER STATUS — current snapshot
+**30 December 2026 · Current takeover folder:** `etherealism-portfolio-takeover-project current state/`
+**Current owner-supplied working URL:** https://etherealism.deed.page/
+
+## Current status at a glance
+
+| Area | Status |
+|---|---|
+| Repository | `Yeedthedeed/PORTFOLIO-`, branch `main`; current snapshot is in the takeover folder |
+| App root | This folder: `package.json`, `index.html`, `src/`, `vite.config.ts` |
+| Original media | Masters remain in repository-root media folders; immutable |
+| Website | Owner supplied https://etherealism.deed.page/ as current working portfolio |
+| Design | Final-stage; preserve approved identity and existing architecture |
+| Build baseline | Prior record: one `dist/index.html`, 2,485,270 bytes, SHA-256 `b68154aa70ae03c6dbaed71875ff3b49b72088f3e8d9d4b404fdc26b904ca1fb`; re-run before relying |
+| Previous QA | Historical Chromium tests and image A/B results are documented; not a substitute for reproducing the current incident |
+| **Image quality / original delivery** | **OPEN · P0 · owner-reported · not fixed** |
+| Deployment | Prior records document deed.page publication; do not deploy/change hosting without owner approval |
+
+## P0 — unresolved image incident
+
+Owner reports low-resolution-looking photographs in some views and long waits when opening originals in album/full-view. Cause not yet proven. Potential explanations include preview/derivative substitution, incorrect manifest mapping, transformed CDN response, stale cache, duplicate requests or slow original transfer.
+
+Prior source contains a scheduler, priority tiers, baked previews, predictive preloading, decode readiness and byte-range assembly. Their presence does not prove correct original delivery.
+
+**Next action:** reproduce with browser network inspection and compare delivered images against repository master files. Start with `src/utils/media.ts`, `AlbumOriginal.tsx`, `MediaImage.tsx`, sphere/archive/film viewers and the data manifests. See `docs/CURRENT-STATE-ADDENDUM-2026-12-30.md` for the full evidence protocol and acceptance criteria.
+
+## Existing project inventory
+
+81 photographs · 16 albums · 10 collections · 4 nested albums · 36 sphere entries · 122 film stills · 203 baked previews (counts from prior source/QA records; verify if changed). React 19 / TypeScript / Vite / Tailwind / Framer Motion / Lenis. One audio engine, one background system, one motion-token system, single-file build.
+
+## Rules
+
+- Preserve original media bytes and metadata; no crop/resize/recompression/conversion/regeneration/duplication.
+- Never silently treat a baked preview as a successfully loaded original.
+- Preserve manifests, IDs, order, album relationships, sphere/ribbon geometry and visual identity.
+- Distinguish owner-reported, source-inspected, locally tested and production-verified claims.
+- Update this file, handoff, QA and changelog whenever a verified project state changes.
+
 **30 December 2026.** The single authoritative answer to “what exists, what is
 verified, what is blocked”. Details: `HANDOFF.md`.
 
