@@ -1,4 +1,54 @@
-# QA CHECKLIST — RELEASE GATES & LAST VERIFIED RUN
+# QA CHECKLIST — CURRENT BASELINE AND OPEN IMAGE INCIDENT
+
+## Historical baseline (30 Dec 2026 project records)
+
+Prior records report:
+- `npx tsc --noEmit` clean; `npm run build` pass; exactly one `dist/index.html`.
+- 2,485,270 bytes; SHA-256 `b68154aa70ae03c6dbaed71875ff3b49b72088f3e8d9d4b404fdc26b904ca1fb`.
+- Chromium viewport checks, 36 sphere cards, 122 frames, no recorded console errors/overflow in the tested set.
+- Prior image A/B tests showed faster selected navigation paths with predictive loading and priority scheduling.
+
+These are historical recorded results. Re-run relevant checks in the current checkout. They do not establish that all original images are delivered at original quality.
+
+## P0 — image quality and original delivery (OPEN)
+
+Owner reports low-resolution-looking images and prolonged full-view waits. Root cause not yet proven; no fix accepted.
+
+### Required tests
+- [ ] Select representative images from photography sphere, photography albums, film stills and full-view.
+- [ ] Identify each repository master by stable ID/path, format, dimensions, byte size and SHA-256.
+- [ ] Capture exact browser request URL, redirects, response status/headers, content type, transfer size, cache state and initiator.
+- [ ] Record delivered `naturalWidth` / `naturalHeight` and compare visual fidelity to master.
+- [ ] Identify whether the rendered image is preview, derivative, transformed CDN response, stale cache, wrong manifest target or original.
+- [ ] Verify full-view mode resolves the selected image's correct master.
+- [ ] Verify repeated open/close and navigation reuse valid cached resources without unnecessary duplicate requests.
+- [ ] Inspect byte-range assembly response completeness and Blob reuse/fallback.
+- [ ] Test cold cache, warm cache, normal network, slower network, album switching and rapid next/previous.
+- [ ] Verify failed original requests never get misreported as successful master loads.
+- [ ] Confirm original masters and manifests remain unchanged.
+
+### Acceptance criteria
+- [ ] Correct master identity for all tested items.
+- [ ] No unintended low-resolution substitution.
+- [ ] Delivered dimensions and visual fidelity match the intended original.
+- [ ] Full-view displays the correct original.
+- [ ] Reopening does not cause avoidable duplicate downloads.
+- [ ] No stale image/race during rapid navigation or album switching.
+- [ ] No regression to design, interaction, accessibility or responsive layout.
+
+## General release checks
+- [ ] `npm ci`
+- [ ] `npx tsc --noEmit`
+- [ ] `npm run build`; `dist/` contains only `index.html`; record byte size and SHA-256
+- [ ] Existing 36 sphere cards, 3 ribbons, 122 film frames and archive structure intact
+- [ ] Keyboard, focus, Escape, scroll restoration and reduced-motion behaviour intact
+- [ ] One audio engine, one background system, single-file build contract intact
+- [ ] Documentation and changelog match actual source and test results
+
+## Not verified / do not claim without testing
+
+Physical iOS/Android behaviour, real device rotation, screen readers, CPU-throttled interaction timing, audio audition, Safari/Firefox network hints, and any new production image-delivery result.
+
 
 ## Deployed build — verified 30 Dec 2026 on the public URL
 - **https://etherealism.deed.page/** HTTP 200 · 2,486,291 bytes as served (build 2,485,270 + 1,021-byte deed badge)
