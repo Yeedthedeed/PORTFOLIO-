@@ -1,4 +1,31 @@
-# PROJECT STATE — CURRENT TAKEOVER SNAPSHOT
+# PROJECT STATE — CURRENT TAKEOVER
+**30 December 2026** · Repository `Yeedthedeed/PORTFOLIO-` · branch `main`  
+**App root:** `etherealism-portfolio-takeover-project current state/`  
+**Owner-supplied live reference:** https://etherealism.deed.page/
+
+## Two-stage plan
+
+- **Stage 1 / next AI:** re-obtain, run, inspect and document the exact current functioning website. This is baseline recovery only. Do not fix image delivery or change features.
+- **Stage 2 / subsequent AI:** after owner acceptance of Stage 1, use the separate image repair prompt to diagnose and correct low-resolution display / slow original full-view loading.
+
+## Current application
+
+React 19 / TypeScript / Vite / Tailwind / Framer Motion / Lenis. Prior records describe one-file `dist/index.html`, one audio engine, one background system, motion tokens and the current archive/filmography features. The incoming agent must verify these against the current source rather than assume.
+
+## Stage 1 required baseline
+
+Record latest commit, working tree, package and environment versions, dependencies, source/config/manifests/media references, typecheck/build results, output file inventory/size/SHA-256, local runtime, live comparison, routes/pages/features/interactions, responsive screenshots, console/runtime/network observations and reproducible launch instructions.
+
+Prior build record: one `dist/index.html`, 2,485,270 bytes, SHA-256 `b68154aa70ae03c6dbaed71875ff3b49b72088f3e8d9d4b404fdc26b904ca1fb`. Historical only; reproduce.
+
+## Deferred known issue
+
+Owner reports low-resolution-looking images and slow opening of album/full-view originals. Cause is not established. Keep this issue open and untouched during Stage 1. Do not change `src/utils/media.ts`, image components, manifests, preview assets, original masters, CDN or host configuration to address it. See current-state addendum.
+
+## Invariants
+
+Original masters immutable. Preserve all manifests, IDs, URLs, ordering, album relationships, approved design, sphere/ribbon geometry, content and credits. No redesign, refactor, image optimisation, derivative generation or deployment during Stage 1. No deployment at Stage 2 without separate explicit approval.
+
 **Date:** 30 December 2026  
 **Repository:** `Yeedthedeed/PORTFOLIO-` · `main`  
 **Current app folder/root:** `etherealism-portfolio-takeover-project current state/`  
