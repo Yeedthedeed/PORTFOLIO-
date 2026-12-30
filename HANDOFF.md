@@ -1,31 +1,29 @@
 # ETHEREALISM — Repository Handoff Pointer
 
-**Current owner-designated working/review website:** https://etherealism-final.deed.page/
+**Current takeover source:** [etherealism-portfolio-takeover-project current state/](./etherealism-portfolio-takeover-project%20current%20state/)
 
-This repository root contains several historical and media folders. The current runnable website is **not** rooted here.
+**Owner-supplied current working website (30 December 2026):** https://etherealism.deed.page/
 
-## Read the authoritative project contract
+The repository root is not the application root. The current runnable application, source code, package configuration, documentation and continuation brief are inside the current takeover folder.
 
-The active source and complete handoff live in:
+## Required reading order
 
-**salim-bakhouch-portfolio- code _handoff Latest version/**
-
-- [Master handoff](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/HANDOFF.md)
-- [Project README](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/README.md)
-- [New-agent continuation prompt](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/CONTINUATION.md)
-- [Current project state](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/docs/PROJECT-STATE.md)
-- [Architecture](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/docs/ARCHITECTURE.md)
-- [Deployment instructions](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/docs/DEPLOYMENT.md)
-
-Do not use this root-level handoff as a source of old build sizes, old deployment URLs, old file counts or previous source-folder instructions. Those historical claims have been superseded.
+1. [Master handoff](./etherealism-portfolio-takeover-project%20current%20state/HANDOFF.md)
+2. [Continuation brief](./etherealism-portfolio-takeover-project%20current%20state/CONTINUATION.md)
+3. [Current-state addendum — read before code changes](./etherealism-portfolio-takeover-project%20current%20state/docs/CURRENT-STATE-ADDENDUM-2026-12-30.md)
+4. [Project state](./etherealism-portfolio-takeover-project%20current%20state/docs/PROJECT-STATE.md)
+5. [Architecture](./etherealism-portfolio-takeover-project%20current%20state/docs/ARCHITECTURE.md)
+6. [Deployment boundaries](./etherealism-portfolio-takeover-project%20current%20state/docs/DEPLOYMENT.md)
+7. [QA checklist](./etherealism-portfolio-takeover-project%20current%20state/docs/QA-CHECKLIST.md)
+8. [Changelog](./etherealism-portfolio-takeover-project%20current%20state/docs/CHANGELOG.md)
 
 ## Takeover rules
 
-1. Open the current owner-designated URL in a real browser.
-2. Work only from the authoritative source folder.
-3. Read its HANDOFF.md and CONTINUATION.md before changing code.
-4. Reproduce the documented type-check and single-file build before editing.
-5. Preserve all original photographic masters, manifests, gallery geometry, interactions and the one-audio/one-background architecture.
-6. Do not redeploy, create a new hosting slug or change canonical metadata without explicit owner approval.
+- Start from the current takeover folder, not the older November source folder or previous-version folder.
+- Repository-root media folders contain the original masters; preserve them in place.
+- The P0 image-quality/original-delivery issue remains open. Reproduce and diagnose it from actual browser network evidence and compare delivered pixels/dimensions against masters before implementation.
+- Preserve the finished visual identity, content, manifests, IDs, album order, sphere/ribbon geometry and one-audio/one-background architecture.
+- Re-run typecheck/build in the actual checkout; earlier build hashes and QA timings are historical baselines until reproduced.
+- Do not deploy or change hosting configuration without explicit owner approval.
 
-The current canonical SEO metadata defect and all other open decisions are documented in the active source folder. Do not invent contact information, external screening links or credits.
+Never claim the image issue, tests, commit or deployment is complete without evidence.
