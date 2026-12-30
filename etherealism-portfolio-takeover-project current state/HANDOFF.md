@@ -1,100 +1,64 @@
 # ETHEREALISM — MASTER HANDOFF
-## Current takeover contract · 30 December 2026
+## Two-stage takeover · 30 December 2026
 
-**Project:** ETHEREALISM — Salim Bakhouch Portfolio  
 **Repository:** https://github.com/Yeedthedeed/PORTFOLIO-  
-**Current project folder:** `etherealism-portfolio-takeover-project current state/`  
-**Working app root:** this folder  
+**Branch:** `main`  
+**Current app root:** `etherealism-portfolio-takeover-project current state/`  
 **Owner-supplied current website:** https://etherealism.deed.page/
 
-> **Read first:** `CONTINUATION.md` and `docs/CURRENT-STATE-ADDENDUM-2026-12-30.md`. The addendum records the latest known state and the unresolved P0 image-delivery incident. If an older document conflicts with this handoff or the actual source, investigate and document the discrepancy; do not silently assume the older statement is correct.
+> Read `CONTINUATION.md` and `docs/CURRENT-STATE-ADDENDUM-2026-12-30.md` first. The critical instruction is sequencing: **Stage 1 recovers and verifies the exact current functioning website. Stage 2, performed by a later AI after owner acceptance, diagnoses and fixes the image-delivery issue.**
 
-## 1. Current source of truth
+## 1. Source of truth
 
-The folder containing this file is the current takeover snapshot committed on `main`. It contains the React 19 / TypeScript / Vite application, package configuration, documentation, QA evidence and continuation brief.
+This folder is the current takeover snapshot, including the React/TypeScript/Vite app, configuration, docs and QA evidence. Original media masters remain in repository-root media folders. The older `salim-bakhouch-portfolio- code _handoff Latest version/` and previous-version folder are historical snapshots, not the starting point.
 
-The original photographs, film stills, posters and portrait remain in the repository-root media folders. These are the master assets. The takeover folder references them through the project's existing asset/data structure; do not move or duplicate them.
+## 2. Stage 1 — FIRST TASK: reproduce the current functioning website
 
-The older `salim-bakhouch-portfolio- code _handoff Latest version/` folder and `Salim Bakhouch Portfolio code documents previous version/` are historical snapshots. Do not use either as the current starting point.
+The next AI must NOT begin by fixing the reported image problem. Its first task is to re-obtain the exact current project state and make it reproducible.
 
-## 2. Current website
+Required sequence:
+1. Fetch the latest `main`; record the exact commit SHA and verify the project folder.
+2. Inspect the entire current application source, package/configuration files, manifests, media references, documentation and available repository-root original assets.
+3. Install dependencies using the committed lockfile; do not casually upgrade packages.
+4. Run typecheck and production build. Record command output, output file count, byte size and SHA-256.
+5. Run the app locally and inspect the current owner-supplied website reference.
+6. Reproduce the current experience: all routes/pages, hero, photography sphere, albums, filmography, film stills, film details, About, Contact, audio, background, navigation, animations, interactions, responsive states and keyboard/focus behaviour.
+7. Compare local build with live reference and document any differences, missing resources, environment dependencies, runtime errors or incomplete reproduction.
+8. Capture a baseline evidence set: desktop, tablet, mobile portrait/landscape; screenshots; console output; relevant network observations; build/typecheck logs; asset inventory; hashes of key source/config/master files.
+9. Repair only omissions or environmental blockers that prevent reproducing the existing committed version. No redesign, optimisation, refactor, content change, new feature or speculative correction.
+10. Produce a precise baseline recovery report and request owner acceptance before Stage 2.
 
-The owner supplied **https://etherealism.deed.page/** as the current working portfolio URL on 30 December 2026. Use it as the visual/behavioural reference. Older Deed and Arena URLs are historical snapshots unless the owner explicitly changes the reference.
+### Explicit Stage 1 exclusions
 
-Prior project records state that this Deed URL was published and browser-checked on 30 December. This handover session has inspected the repository records but has not independently repeated all live browser/network QA. Preserve that distinction.
+- Do not fix, optimise, refactor, replace or experiment with the image-delivery pipeline.
+- Do not alter `src/utils/media.ts`, image components, manifests, preview mappings, original media or CDN/host configuration for the purpose of resolving the known image issue.
+- Do not generate WebP/AVIF derivatives, compress images, alter originals or add image services.
+- Do not redesign, polish, rewrite copy, change credits or introduce features.
+- Do not deploy or change hosting settings.
+- Do not label the known image issue as fixed. Record it as a deferred known issue.
 
-## 3. Immediate P0 issue — original image quality and loading
+If a code change is strictly required to make the current committed version run in the recovery environment, explain the reason, isolate it, document it and obtain approval before broadening scope.
 
-**OPEN · NOT FIXED · OWNER-REPORTED · FIRST PRIORITY**
+## 3. Stage 2 — deferred image-delivery repair
 
-The owner reports a recurring defect:
-- Some images appear low-resolution rather than showing the intended original.
-- Opening photographs in albums or full-view can leave the original loading for an extended period.
-- The owner suspects compression, derivative substitution or low-resolution replicas; this is a hypothesis, not an established root cause.
+Only after the owner accepts the recovered baseline should a subsequent AI receive the separate **ETHEREALISM — Image Original Fidelity & Delivery Repair** prompt. That later AI must diagnose the recurring low-resolution display / slow full-view original issue using browser network evidence and master-file comparisons. It must work against the accepted baseline, not an unverified or partially reconstructed version.
 
-Previous implementation records describe a shared scheduler, priority tiers, baked previews, predictive preloading, decode readiness and parallel byte-range assembly. Those features do not prove that the correct original is ultimately displayed or that it is promptly available.
+The owner-reported symptoms are not a proven root cause. Possible causes include preview substitution, wrong manifest mapping, transformed CDN delivery, stale cache, range assembly or request scheduling. Do not assume which one is responsible.
 
-The next agent must reproduce and diagnose the issue before changing the image pipeline. Start with:
-- `src/utils/media.ts`
-- `src/components/AlbumOriginal.tsx`
-- `src/components/MediaImage.tsx`
-- `src/components/ScrollSphere.tsx`
-- `src/components/PhotographyGallery.tsx`
-- `src/components/FilmographyGallery.tsx`
-- `src/components/FilmStillsShowcase.tsx`
-- `src/components/FilmDetail.tsx`
-- `src/components/FilmSpiral.tsx`
-- `src/data/photographyManifest.ts`, `filmStills.ts`, `birthPermit.ts` and preview modules
-- repository-root original media folders.
+## 4. Current website reference
 
-Trace the complete path: master file → manifest/ID → source URL → resolver/host selection → network response → cache → decoded image → rendered view.
+Owner supplied https://etherealism.deed.page/ as the current working portfolio on 30 December 2026. Older Deed/Arena URLs are historical unless the owner explicitly changes the reference. Earlier docs record publication and QA, but the next AI must independently compare the current live reference with the committed app.
 
-For representative images, record the original file's identity, dimensions, format, size and SHA-256; exact browser request URL, redirects, response headers/status, transfer size and cache state; delivered natural dimensions; and visual fidelity against the master. Verify sphere, photography album, film stills and full-view paths with cold/warm cache and normal/slower network conditions.
+## 5. Existing architecture and invariants
 
-Do not:
-- alter, recompress, resize, crop, recolour, regenerate, rename, move, overwrite or duplicate original masters;
-- silently substitute a preview or derivative for the original;
-- generate WebP/AVIF derivatives;
-- rewrite manifests, IDs, order or album relationships without evidence and owner approval;
-- add another speculative preloader, image service or complex engine before identifying the actual cause;
-- claim resolution based only on a screenshot or a faster preview.
+The project includes a deep-blue environment, silver/pearl type, restrained orange counterlight, Optical Aperture, photography sphere, film ribbons, photography and film archives, About/Contact, one global audio engine, one background system, motion tokens and a single-file build.
 
-The fix must prove correct master identity, appropriate delivered dimensions and visual fidelity, full-view original resolution, request reuse/cache behaviour and no regressions.
+Preserve all content, original masters, manifests, IDs, URLs, order, album relationships, sphere/ribbon geometry, credits, interaction and architecture. No changes to original master media under any circumstances.
 
-## 4. Existing implementation and design invariants
+## 6. Historical build baseline
 
-The project includes a cinematic blue environment, silver/pearl typography, restrained orange counterlight, Optical Aperture background, photography sphere, film ribbons, photography and film archives, About and Contact, one global audio engine, one background system, motion tokens and a single-file production build.
+Prior records report `npx tsc --noEmit` clean and `npm run build` passing; exactly one `dist/index.html`, 2,485,270 bytes, SHA-256 `b68154aa70ae03c6dbaed71875ff3b49b72088f3e8d9d4b404fdc26b904ca1fb`. These are historical values. Stage 1 must reproduce and record actual results.
 
-Preserve the existing design and interactions. This is final-stage stabilisation, not a redesign.
+## 7. Release boundary
 
-Protect:
-- all original media masters;
-- manifests, preview relationships, IDs, URLs, album ordering and collection relationships;
-- sphere and ribbon geometry, motion and interaction;
-- existing identity and film credits;
-- keyboard, focus, Escape, scroll restoration and reduced-motion behaviour;
-- single audio/background architecture and single-file build contract.
-
-## 5. Build and verification baseline
-
-Prior project records state:
-- `npx tsc --noEmit` clean;
-- `npm run build` succeeds;
-- exactly one `dist/index.html`;
-- output 2,485,270 bytes, SHA-256 `b68154aa70ae03c6dbaed71875ff3b49b72088f3e8d9d4b404fdc26b904ca1fb`.
-
-These are historical recorded values. Re-run `npm ci`, typecheck and build in the actual checkout before relying on them. Re-run image-specific network and fidelity tests separately.
-
-## 6. Required working method
-
-1. Read the continuation and current-state addendum.
-2. Inspect the live reference and actual current source.
-3. Reproduce the image issue and collect evidence.
-4. Establish the root cause before implementation.
-5. Make the smallest evidence-led correction.
-6. Verify original-file integrity, delivered resolution, network/cache behaviour and full-view experience.
-7. Regression-test the entire existing site.
-8. Update docs, QA evidence and changelog to match actual code.
-9. Report exactly what was source-inspected, tested locally and verified in production.
-
-Do not deploy or change hosting configuration without explicit owner approval. Never claim a commit, deployment or test that did not happen.
+No deployment, slug/domain/canonical metadata change or hosting modification without explicit owner approval. Never claim tests, source recovery, commits or deployment that did not happen.
