@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#050709" />
+    <meta
+      name="description"
+      content="ETHEREALISM — the portfolio of Salim Bakhouch, filmmaker and screenwriter working across cinematography, lighting and colour grading. Photography, three short films and selected film stills."
+    />
+    <meta property="og:title" content="Salim Bakhouch Portfolio Website" />
+    <meta
+      property="og:description"
+      content="Salim Bakhouch Portfolio Website — a spatial photography archive and selected film stills."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="author" content="Salim Bakhouch" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ETHEREALISM — Salim Bakhouch" />
+    <meta name="twitter:description" content="Photography and film by Salim Bakhouch — filmmaker, screenwriter, director of photography and colourist." />
+    <meta property="og:url" content="https://etherealism.deed.page/" />
+    <link rel="canonical" href="https://etherealism.deed.page/" />
+    <meta property="og:site_name" content="Salim Bakhouch Portfolio Website" />
+    <meta name="application-name" content="Salim Bakhouch Portfolio Website" />
+    <meta name="apple-mobile-web-app-title" content="Salim Bakhouch" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23050709'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='38' font-style='italic' fill='%237ec4ff'%3EIV%3C/text%3E%3C/svg%3E"
+    />
+    <title>ETHEREALISM — Salim Bakhouch · Filmmaker &amp; Screenwriter</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "ETHEREALISM — Salim Bakhouch",
+        "alternateName": "Salim Bakhouch — Photography & Film",
+        "url": "https://etherealism.deed.page/",
+        "description": "Photography and film portfolio of Salim Bakhouch — filmmaker and screenwriter working across cinematography, lighting and colour grading.",
+        "author": {
+          "@type": "Person",
+          "name": "Salim Bakhouch",
+          "jobTitle": "Filmmaker & Screenwriter",
+          "nationality": "Tunisia"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <script>
+      /* Device layout bootstrap — runs before first paint so a phone opens
+         directly in the mobile presentation with no desktop flash. */
+      (function () {
+        try {
+          var stored = localStorage.getItem("iv-layout-preference");
+          var forced =
+            stored === "phone" || stored === "tablet" || stored === "desktop"
+              ? stored
+              : null;
+          var coarse = window.matchMedia("(pointer: coarse)").matches;
+          var detect = function () {
+            var width = window.innerWidth;
+            var shortSide = Math.min(width, window.innerHeight);
+            var layout = forced
+              ? forced
+              : shortSide < 600 && coarse || width < 768
+                ? "phone"
+                : coarse
+                  ? width <= 1400
+                    ? "tablet"
+                    : "desktop"
+                  : width <= 1180
+                    ? "tablet"
+                    : "desktop";
+            /* Viewport orientation, matching the CSS media query. Screen
+               orientation describes the physical display and would disagree
+               with a narrow desktop window. */
+            var height = window.innerHeight;
+            var orientation =
+              width === height
+                ? (window.screen && window.screen.orientation &&
+                    /portrait/.test(window.screen.orientation.type || "")
+                      ? "portrait"
+                      : "landscape")
+                : width > height
+                  ? "landscape"
+                  : "portrait";
+            document.documentElement.dataset.layout = layout;
+            document.documentElement.dataset.orientation = orientation;
+            document.documentElement.dataset.pointer = coarse ? "coarse" : "fine";
+          };
+          detect();
+          /* A rotated phone or a tablet turned on its side changes the viewport
+             without a reload. Re-evaluate once per frame, then again after the
+             mobile browser has published the final dimensions. */
+          var queued = false;
+          var schedule = function () {
+            if (queued) return;
+            queued = true;
+            requestAnimationFrame(function () {
+              queued = false;
+              detect();
+            });
+          };
+          window.addEventListener("resize", schedule, { passive: true });
+          window.addEventListener("orientationchange", function () {
+            schedule();
+            setTimeout(schedule, 120);
+            setTimeout(schedule, 420);
+            setTimeout(schedule, 900);
+          }, { passive: true });
+        } catch (error) {
+          /* Layout CSS still applies without the bootstrap. */
+        }
+      })();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
