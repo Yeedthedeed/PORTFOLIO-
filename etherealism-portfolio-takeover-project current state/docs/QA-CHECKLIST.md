@@ -1,4 +1,43 @@
-# QA CHECKLIST — CURRENT BASELINE AND OPEN IMAGE INCIDENT
+# QA CHECKLIST — STAGE 1 BASELINE RECOVERY / STAGE 2 DEFERRED
+
+## Stage 1 — next AI's first assignment
+
+- [ ] Fetch latest `main`; record commit SHA and working tree state.
+- [ ] Verify current app root and inspect all source/config/lockfiles/manifests.
+- [ ] Inventory original media references and repository-root master directories; do not modify them.
+- [ ] Install dependencies from lockfile; record runtime/tool versions.
+- [ ] Run `npx tsc --noEmit`; save output and exit code.
+- [ ] Run `npm run build`; record output file count, size and SHA-256.
+- [ ] Run the local application and compare against https://etherealism.deed.page/.
+- [ ] Verify hero, sphere, albums, filmography, film details/stills, About, Contact, audio, background, navigation and transitions.
+- [ ] Verify keyboard/focus/Escape/scroll and responsive desktop/tablet/mobile portrait+landscape.
+- [ ] Capture screenshots and console/runtime/network evidence.
+- [ ] Document local-vs-live differences, environment dependencies, known issues and unverified areas.
+- [ ] Provide reproducible launch instructions and request owner acceptance.
+
+### Stage 1 prohibited actions
+
+- [ ] Do not fix image loading or quality.
+- [ ] Do not alter media resolver, image components, manifests, preview mapping, image URLs, CDN or hosting for image delivery.
+- [ ] Do not create image derivatives or modify original masters.
+- [ ] Do not redesign, refactor, upgrade dependencies or add features.
+- [ ] Do not deploy.
+
+## Stage 2 — later image repair agent (not part of Stage 1)
+
+After baseline accepted:
+- [ ] Identify exact master for representative sphere, album, film still and full-view images.
+- [ ] Capture actual browser request URL, redirects, status/headers, content type, transfer size, cache state and initiator.
+- [ ] Compare delivered natural dimensions and visual fidelity to master.
+- [ ] Determine preview substitution, wrong mapping, CDN transform, stale cache, range assembly or other proven cause.
+- [ ] Verify full-view original mapping, repeat-open request reuse, cold/warm cache, slower network, rapid navigation.
+- [ ] Implement smallest proven fix; preserve masters.
+- [ ] Re-run all Stage 1 regression checks and obtain owner approval before deployment.
+
+## Historical baseline
+
+Prior records: typecheck clean, build passed, one `dist/index.html`, 2,485,270 bytes, SHA-256 `b68154aa70ae03c6dbaed71875ff3b49b72088f3e8d9d4b404fdc26b904ca1fb`. Historical only; Stage 1 must reproduce.
+
 
 ## Historical baseline (30 Dec 2026 project records)
 
