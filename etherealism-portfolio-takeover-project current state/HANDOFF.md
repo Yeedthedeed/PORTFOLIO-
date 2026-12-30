@@ -62,3 +62,8 @@ Prior records report `npx tsc --noEmit` clean and `npm run build` passing; exact
 ## 7. Release boundary
 
 No deployment, slug/domain/canonical metadata change or hosting modification without explicit owner approval. Never claim tests, source recovery, commits or deployment that did not happen.
+
+
+## Deferred Stage 2 prompt
+
+The later AI must use [`docs/IMAGE-DELIVERY-REPAIR-PROMPT.md`](./docs/IMAGE-DELIVERY-REPAIR-PROMPT.md) only after Stage 1 baseline recovery has been completed and accepted by the owner. Do not execute that prompt as part of the initial takeover.
