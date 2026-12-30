@@ -1,49 +1,31 @@
 # ETHEREALISM — Repository
 
-This repository contains the source media, historical snapshots and the current ETHEREALISM portfolio project.
+This repository contains the current ETHEREALISM portfolio source, original media masters and historical snapshots.
 
-> **The active runnable application and current project contract are inside the authoritative source folder below. Do not run, edit or deploy from the repository root.**
+> **Current takeover source:** [etherealism-portfolio-takeover-project current state/](./etherealism-portfolio-takeover-project%20current%20state/)
 
-## Current project
+**Owner-supplied current working website (30 December 2026):** https://etherealism.deed.page/
 
-**Owner-designated working/review website:** https://etherealism-final.deed.page/
+## Start here
 
-**Authoritative source folder:**
-[Open the current project source and handoff](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/)
+1. [Current master handoff](./etherealism-portfolio-takeover-project%20current%20state/HANDOFF.md)
+2. [Next-agent continuation brief](./etherealism-portfolio-takeover-project%20current%20state/CONTINUATION.md)
+3. [Current-state addendum and open image incident](./etherealism-portfolio-takeover-project%20current%20state/docs/CURRENT-STATE-ADDENDUM-2026-12-30.md)
+4. [Project README](./etherealism-portfolio-takeover-project%20current%20state/README.md)
+5. [Architecture](./etherealism-portfolio-takeover-project%20current%20state/docs/ARCHITECTURE.md)
+6. [QA checklist](./etherealism-portfolio-takeover-project%20current%20state/docs/QA-CHECKLIST.md)
 
-Start here:
-1. [Current master handoff](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/HANDOFF.md)
-2. [Project README](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/README.md)
-3. [Paste-ready next-agent continuation](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/CONTINUATION.md)
-4. [Project state](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/docs/PROJECT-STATE.md)
-5. [Architecture](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/docs/ARCHITECTURE.md)
-6. [Deployment rules](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/docs/DEPLOYMENT.md)
+## Repository layout
 
-## Approved project identity
+- `etherealism-portfolio-takeover-project current state/` — **current app root, source and handover**.
+- `salim-bakhouch-portfolio- code _handoff Latest version/` — older snapshot, historical/superseded.
+- `Salim Bakhouch Portfolio code documents previous version/` — historical snapshot.
+- Repository-root media folders — original photographs, film stills, posters and portrait masters; immutable.
 
-ETHEREALISM is a cinematic photography and film portfolio. Its approved design direction is one blue world, silver/pearl typography and a restrained orange counterlight; the original photographs and film stills remain the subjects.
+## Immediate priority
 
-The current project includes:
-- Editorial hero and portrait/Viewfinder.
-- 36-image photography sphere and 81-photo archive.
-- Three film ribbons and 122 film stills.
-- Featured project, filmography/photography archives, About and Contact.
-- Optical Aperture background, static fine grain, frame-edge interaction lighting and one global audio engine.
+The owner reports a recurring P0 image-delivery defect: some images appear low-resolution and full-view originals can take too long to load. This is unresolved. Diagnose the real browser delivery path and compare delivered images against the repository masters before changing the pipeline. Read the current-state addendum first.
 
-The current project README and HANDOFF document the exact source, approved state, build identity, invariants and open decisions.
+## Invariants
 
-## Repository contents
-
-- `salim-bakhouch-portfolio- code _handoff Latest version/` — **current active source and project documentation**.
-- `Salim Bakhouch Portfolio code documents previous version/` — historical source snapshot; do not use as the current project.
-- Root-level media folders — source photographs, film stills, posters and portfolio assets. Original media must remain unchanged.
-
-## Non-negotiable
-
-- Do not modify original master photographs, stills or poster artwork.
-- Do not change manifests, image URLs/order, album relationships, sphere or ribbon geometry.
-- Preserve the single-file build contract.
-- Do not introduce a second lighting/background or audio engine.
-- Do not deploy, create a new hosting slug or alter canonical metadata without explicit owner approval.
-
-The repository-root HANDOFF.md is an entry-point pointer. The authoritative project contract is in the active source folder's HANDOFF.md.
+Do not alter, recompress, resize, crop, recolour, regenerate, convert or duplicate original masters. Preserve manifests, IDs, URLs, ordering, album relationships, sphere/ribbon geometry, approved design, single audio/background systems and the single-file build contract. Do not deploy or change hosting without explicit owner approval.
