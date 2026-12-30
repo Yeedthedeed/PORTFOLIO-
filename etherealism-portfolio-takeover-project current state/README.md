@@ -1,80 +1,70 @@
 # ETHEREALISM — Salim Bakhouch Portfolio
 
-Cinematic photography and film portfolio. **Approved identity:** one blue world,
-silver/pearl typography, one restrained orange counterlight — the photographs and
-film stills are always the subject.
+**Handover snapshot: 30 December 2026.** Current takeover source: this folder. Owner-supplied working website: **https://etherealism.deed.page/**.
 
-> **Handover snapshot — 30 December 2026.** This workspace holds the latest
-> verified source, **live at https://etherealism.deed.page/** (published 30 Dec,
-> verified in a browser). GitHub is still behind it. Start with
-> [HANDOFF.md](./HANDOFF.md), then [CONTINUATION.md](./CONTINUATION.md).
+> Read [HANDOFF.md](./HANDOFF.md), [CONTINUATION.md](./CONTINUATION.md), and [docs/CURRENT-STATE-ADDENDUM-2026-12-30.md](./docs/CURRENT-STATE-ADDENDUM-2026-12-30.md) before making changes.
 
-## Current state
+## Current project status
 
-| Field | Value |
-|---|---|
-| Latest source | this workspace (app root = repo root here; 75 `src` files) |
-| Production output | one self-contained `dist/index.html` |
-| Build identity | **2,485,270 bytes** · SHA-256 `b68154aa70ae03c6dbaed71875ff3b49b72088f3e8d9d4b404fdc26b904ca1fb` |
-| Typecheck / build | clean / pass; deterministic across rebuilds |
-| GitHub | `Yeedthedeed/PORTFOLIO-` · `main` @ `c1f0e474` — **behind this workspace** (49 identical · 24 modified · 2 added) |
-| GitHub app folder | `salim-bakhouch-portfolio- code _handoff Latest version/` |
-| **Live public URL** | **https://etherealism.deed.page/** — published 30 Dec 2026 (deed.page, free plan, permanent) |
-| Older review URL (untouched) | https://etherealism-final.deed.page/ |
-| Arena preview (older snapshot) | https://01a21e7f-b28e-7a14-aaef-c9eb810d445e.arena.site/ |
-| GitHub push | **not done** — no token in the sandbox |
-| Updating the live site | `./scripts/deploy.sh etherealism` (token in `~/.config/deed-page/token`, never commit) |
-| Sync bundle | `exports/etherealism-sync-phase-00-01.tar.gz` + `exports/README.md` |
+- Current takeover folder and app root: `etherealism-portfolio-takeover-project current state/`.
+- Current live reference supplied by owner: https://etherealism.deed.page/
+- Project is in final-stage stabilisation.
+- **Next agent's FIRST task is baseline recovery only:** re-obtain, run, inspect, and document the exact current website state from the committed source. Do not fix the image issue, optimise, redesign, refactor, or alter content during this stage.
+- **Image quality / original-delivery issue:** known owner-reported unresolved issue, deliberately deferred until baseline recovery is complete and accepted. See current-state addendum.
+- Original media masters remain in repository-root media folders and are immutable.
+- Prior recorded build baseline: one `dist/index.html`, 2,485,270 bytes, SHA-256 `b68154aa70ae03c6dbaed71875ff3b49b72088f3e8d9d4b404fdc26b904ca1fb`. Re-run; do not assume this is the current build.
 
-## Run
+## First task: recover the current functioning state
+
+1. Clone/fetch the latest `main` and verify the actual commit.
+2. Inspect this folder's complete source, package files, manifests, assets and handover docs.
+3. Install dependencies and run the exact current build and typecheck.
+4. Run the application locally and compare its current functioning state with https://etherealism.deed.page/.
+5. Verify existing routes, pages, interactions, image mappings, sphere, film ribbons, galleries, film details, About, Contact, audio, background, responsive layouts and keyboard behaviour.
+6. Record screenshots, console/network observations, environment details, build output, file hashes and any differences.
+7. Resolve missing source/config/assets only as needed to reproduce the current version; do not introduce feature changes.
+8. Produce a reproducible baseline report and ask the owner to confirm that the recovered version matches the intended current website.
+
+**Do not investigate or fix the low-resolution / slow-original issue in this first stage.** Record it as a known deferred issue without changing the image pipeline.
+
+## Run locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 npx tsc --noEmit
-npm run build      # dist/ must contain only index.html
+npm run build
 npm run preview
 ```
 
-## What the site contains
+## Key project files
 
-Hero / portrait → marquee → **Photography** (36-image sphere over an 81-photo,
-16-album, 10-collection archive) → **Filmography** (Delusion of Negation 29,
-Zakia's Clock 50, The Birth Permit 43 = **122 stills**) → Featured project →
-Archive links → **About** → **Contact** (“Let's shoot!” + communication orbit) →
-footer. One Optical Aperture background, one audio engine, one motion token file.
-An image-delivery scheduler adds an instant baked preview in every viewer plus
-predictive preloading of the next stills in album order.
+- `src/utils/media.ts` — media resolver and delivery scheduler.
+- `src/components/AlbumOriginal.tsx`, `MediaImage.tsx` — image rendering primitives.
+- `src/components/ScrollSphere.tsx`, `PhotographyGallery.tsx` — photography sphere/archive.
+- `src/components/FilmographyGallery.tsx`, `FilmStillsShowcase.tsx`, `FilmDetail.tsx`, `FilmSpiral.tsx` — film content and viewers.
+- `src/data/*` — manifests, IDs, ordering and preview relationships.
+- `docs/` — project state, architecture, deployment, QA and handover records.
 
-## Source map
+## Invariants
 
-- `src/App.tsx` — page composition; synchronous surface swaps (`utils/transition.ts`).
-- `src/components/Background.tsx` — Optical Aperture (scroll-timeline CSS, static grain).
-- `src/components/ScrollSphere.tsx` — 36-plate sphere + album viewer.
-- `src/components/FilmSections.tsx`, `FilmSpiral.tsx` — three films, one ribbon engine.
-- `src/components/PhotographyGallery.tsx`, `AlbumOriginal.tsx` — archive + delivery tile.
-- `src/components/FilmStillsShowcase.tsx`, `FilmDetail.tsx` — film stills album + viewer.
-- `src/components/About.tsx`, `Footer.tsx`, `ContactOrbit.tsx` — identity + contact.
-- `src/data/personalIdentity.ts` — single source of identity copy, CV and destinations.
-- `src/utils/media.ts` — sole media resolver **and** delivery scheduler.
-- `src/audio/SoundEngine.ts` — sole audio engine. `src/motion.ts` — motion tokens.
-- `src/hooks/useDeviceLayout.ts` — `data-layout` + `data-orientation`; rotation handling.
+Preserve the deep-blue environment, silver/pearl typography, restrained orange counterlight, Optical Aperture, 36-image sphere, three film ribbons, archive structure, content, original media, manifests, IDs, ordering, album relationships, one audio engine, one background system and single-file build contract.
 
-## Documentation
+No original master may be cropped, resized, recompressed, recoloured, filtered, regenerated, converted, renamed, moved, overwritten or duplicated. Do not deploy without explicit owner approval.
 
-1. [HANDOFF.md](./HANDOFF.md) — master contract
-2. [CONTINUATION.md](./CONTINUATION.md) — paste-ready next-agent brief
-3. [docs/HANDOVER-STATUS.md](./docs/HANDOVER-STATUS.md) — what exists / verified / blocked
-4. [docs/PROJECT-STATE.md](./docs/PROJECT-STATE.md) · [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md)
-5. [docs/DEPLOYMENT.md](./docs/DEPLOYMENT.md) · [docs/QA-CHECKLIST.md](./docs/QA-CHECKLIST.md)
-6. [docs/CHANGELOG.md](./docs/CHANGELOG.md) · [docs/PHASE-00-RECONCILIATION.md](./docs/PHASE-00-RECONCILIATION.md) · [docs/PHASE-07-IDENTITY.md](./docs/PHASE-07-IDENTITY.md)
-7. `docs/evidence/` — 26 screenshots; `exports/` — sync bundle
+## Documentation order
 
-## Non-negotiable invariants
+1. [HANDOFF.md](./HANDOFF.md)
+2. [CONTINUATION.md](./CONTINUATION.md)
+3. [Current-state addendum](./docs/CURRENT-STATE-ADDENDUM-2026-12-30.md)
+4. [Handover status](./docs/HANDOVER-STATUS.md)
+5. [Project state](./docs/PROJECT-STATE.md)
+6. [Architecture](./docs/ARCHITECTURE.md)
+7. [Deployment](./docs/DEPLOYMENT.md)
+8. [QA checklist](./docs/QA-CHECKLIST.md)
+9. [Changelog](./docs/CHANGELOG.md)
 
-Never crop, resize, recompress, recolour, filter or regenerate original media; no
-WebP/AVIF or duplicate images. Do not change manifests, IDs, URLs, ordering or
-album relationships. Keep one audio engine, one background, one `dist/index.html`.
-Preserve keyboard, focus, Escape, scroll restoration, reduced motion and mobile
-fallbacks. Do not invent credits, links or credentials. No deployment without the
-owner’s token and approval.
+
+## Deferred Stage 2 prompt
+
+The later AI must use [`docs/IMAGE-DELIVERY-REPAIR-PROMPT.md`](./docs/IMAGE-DELIVERY-REPAIR-PROMPT.md) only after Stage 1 baseline recovery has been completed and accepted by the owner. Do not execute that prompt as part of the initial takeover.

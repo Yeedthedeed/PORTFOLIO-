@@ -1,58 +1,105 @@
-# CONTINUATION — next-agent brief (handover snapshot 30 Dec 2026)
+# CONTINUATION — NEXT MODEL / AGENT
+## ETHEREALISM · 30 December 2026 · TWO-STAGE SEQUENCE
 
-You are taking over **ETHEREALISM — Salim Bakhouch Portfolio**. Read
-`HANDOFF.md` first, then `docs/HANDOVER-STATUS.md`, `docs/PROJECT-STATE.md`,
-`docs/ARCHITECTURE.md`, `docs/DEPLOYMENT.md`, `docs/QA-CHECKLIST.md`.
+You are taking over **ETHEREALISM — Salim Bakhouch Portfolio**, a project already in its final stages.
 
-## Where things actually stand
+**Repository:** https://github.com/Yeedthedeed/PORTFOLIO-  
+**Branch:** `main`  
+**Current app root:** `etherealism-portfolio-takeover-project current state/`  
+**Current live reference supplied by owner:** https://etherealism.deed.page/
 
-- **Latest verified source is this workspace** (app root = workspace root).
-  `npx tsc --noEmit` clean · `npm run build` pass · `dist/` = one `index.html` ·
-  **2,485,270 bytes** · SHA-256 `b68154aa70ae03c6dbaed71875ff3b49b72088f3e8d9d4b404fdc26b904ca1fb`
-  (deterministic; docs no longer affect the hash).
-- **GitHub is behind:** `Yeedthedeed/PORTFOLIO-` `main` @ `c1f0e474`, older build.
-  Vs the remote app folder: **49 identical · 24 modified · 2 added · 0 missing**
-  (list in HANDOFF §3; added = `ContactOrbit.tsx`, `personalIdentity.ts`).
-- **Published and verified:** **https://etherealism.deed.page/** serves exactly
-  this build (as served: build + 1,021-byte deed.page badge). Update it with
-  `./scripts/deploy.sh etherealism` (token stored at `~/.config/deed-page/token`;
-  never commit it). `etherealism-final.deed.page` and the Arena preview are older
-  snapshots, untouched.
-- **GitHub push is the only blocked step** (no token in the sandbox; `git push`
-  fails with “could not read Username”). Do not claim a push without evidence.
-- Sync bundle: `exports/etherealism-sync-phase-00-01.tar.gz` (+ `exports/README.md`).
+## Your FIRST task is NOT to fix the image issue
 
-## First actions
+Your first task is to **re-obtain, run, inspect, and document the entire current functioning website exactly as it exists now**. The known image issue is deliberately deferred until the current baseline is recovered and accepted by the owner.
 
-1. `npm install && npx tsc --noEmit && npm run build` — confirm one
-   `dist/index.html` with the hash above.
-2. Diff `src/` against GitHub as in HANDOFF §3 (a shallow sparse clone of the app
-   folder is enough).
-3. Only if the owner asks for sync/publish and supplies a token: apply the bundle
-   into `salim-bakhouch-portfolio- code _handoff Latest version/`, build, commit,
-   push to `main`, verify the remote tree; then republish Arena or deploy
-   `dist/index.html` with `DEED_TOKEN`. Never force-push; pull first.
+### Read in this order
 
-## Hard rules
+1. `HANDOFF.md`
+2. `docs/CURRENT-STATE-ADDENDUM-2026-12-30.md`
+3. `docs/HANDOVER-STATUS.md`
+4. `docs/PROJECT-STATE.md`
+5. `docs/ARCHITECTURE.md`
+6. `docs/DEPLOYMENT.md`
+7. `docs/QA-CHECKLIST.md`
+8. `docs/CHANGELOG.md`
 
-Preserve the blue world / silver type / restrained orange counterlight, the
-Optical Aperture, the 36-image sphere, three ribbons, 122 stills, 81 photographs,
-16 albums, 10 collections, baked previews, the media resolver schema, the single
-audio engine, the single motion token file and all manifests. Never alter,
-re-encode or duplicate original media (no WebP/AVIF). About copy stays concise
-and professional. Never fabricate credits, dates, links, emails or credentials.
-Do not reintroduce rejected directions (see `docs/PHASE-07-IDENTITY.md`).
+## STAGE 1 — COMPLETE CURRENT-STATE RECOVERY (your assignment)
 
-## Open owner inputs
+### A. Recover the actual source state
+- Fetch latest `main`; record commit SHA and working tree status.
+- Confirm this folder is the actual app root.
+- Inspect all source files, package manifests/lockfile, Vite/TypeScript/build configuration, environment requirements, asset references, data manifests and project documentation.
+- Verify the repository-root original media folders and their relationship to the current source. Do not modify or duplicate masters.
+- Do not rely solely on old handoff summaries; verify claims against actual source.
 
-FilmFreeway URL · GitHub profile decision · direct *Delusion of Negation*
-screening link · press/representation contacts · confirm the Delusion and Birth
-Permit credits as biography · confirm the WhatsApp number may be public ·
-canonical domain choice (Arena URL today) · second-language edition · formal
-approval of the identity copy.
+### B. Rebuild and run the current version
+- Install dependencies using the committed lockfile; do not upgrade packages.
+- Run `npx tsc --noEmit` and `npm run build`.
+- Record full relevant output, exit codes, output file count, file sizes and SHA-256.
+- Run the local application with the intended production preview and development server as useful.
+- Identify environment variables, host dependencies, external URLs or platform behaviours needed for faithful reproduction. Never expose secrets.
 
-## Not verified (do not claim)
+### C. Re-obtain the entire functioning website
+Compare the local current build with https://etherealism.deed.page/ and verify the complete experience, not just the landing page:
+- initial loader/hero and navigation;
+- photography sphere, all sphere entries and transition behaviour;
+- photography archive, album listings, album contents, selection and full-view behaviour as currently implemented;
+- filmography, film cards, film details, film stills, film ribbons/spiral and attribution;
+- About and Contact;
+- sound controls and audio behaviour;
+- background, animation and transitions;
+- scroll, modal/viewer open-close, Escape, focus and keyboard behaviour;
+- desktop, tablet, mobile portrait and landscape layouts;
+- route refresh, direct navigation, external links and error/fallback states.
 
-Physical iOS/Android devices and real rotation · screen readers · CPU-throttled
-interaction timing · audio audition. Safari/Firefox network hints fall back to
-the default delivery budget.
+The purpose is to recover the current state, including known imperfections—not to silently correct them. If the local version differs from the live site, determine whether the difference is source, build, environment, cache, deployment or external-host behaviour. Record evidence.
+
+### D. Establish a reproducible baseline
+Deliver:
+1. exact Git commit and source folder;
+2. environment/runtime/dependency versions;
+3. install, typecheck, build and run commands with results;
+4. build output inventory, size and SHA-256;
+5. route/page/feature inventory;
+6. responsive screenshot evidence;
+7. console/runtime errors and relevant network failures;
+8. media manifest and original-asset inventory (without editing assets);
+9. local-vs-live comparison table;
+10. known issues and unverified areas;
+11. exact steps for another AI to launch the recovered project.
+
+### E. Stage 1 boundaries — STRICT
+During recovery, do not:
+- fix or optimise image loading;
+- alter `src/utils/media.ts`, image components, manifests, previews, CDN or hosting configuration to address image delivery;
+- change image quality, source resolution, file formats or asset URLs;
+- create WebP/AVIF or other derivatives;
+- modify original master files;
+- redesign, refactor, rewrite copy, change credits or add features;
+- deploy or publish.
+
+You may make a narrowly scoped correction only if a verified issue prevents the committed current version from running at all. Explain it first, isolate the change, and obtain owner approval. Prefer documenting blockers over speculative fixes.
+
+### F. Completion gate
+Do not proceed to image repair automatically. Submit the baseline recovery report and wait for the owner to confirm that the current version has been successfully re-obtained. The owner may then hand the separate repair prompt to another AI/model.
+
+## STAGE 2 — DEFERRED TASK (NOT YOUR FIRST TASK)
+
+After Stage 1 is accepted, a subsequent AI will receive a separate prompt to investigate and permanently correct the image-quality/original-delivery problem. The owner reports that some images look low-resolution and full-view originals take too long to load. This is a symptom report, not a proven diagnosis.
+
+Do not begin Stage 2 unless the owner explicitly asks you to take it on after baseline recovery. The Stage 2 prompt will require comparison of actual browser-delivered images against original master files, request/response inspection, cache and preview analysis, and a minimal evidence-led fix.
+
+## Project invariants
+
+Preserve ETHEREALISM's existing final-stage identity: deep-blue environment, silver/pearl typography, restrained orange counterlight, Optical Aperture, photography sphere, three film ribbons, archive structure, About/Contact, original media, manifests, IDs, order, credits, one audio engine, one background system and single-file build contract.
+
+Original masters are immutable. No deployment or hosting changes without explicit owner approval.
+
+## First response to the owner
+
+Confirm that you understand the assignment is **baseline recovery only**. State that you will not fix the image issue in this stage. Then begin source and environment recovery, and report evidence rather than assumptions.
+
+
+## Deferred Stage 2 prompt
+
+The later AI must use [`docs/IMAGE-DELIVERY-REPAIR-PROMPT.md`](./docs/IMAGE-DELIVERY-REPAIR-PROMPT.md) only after Stage 1 baseline recovery has been completed and accepted by the owner. Do not execute that prompt as part of the initial takeover.

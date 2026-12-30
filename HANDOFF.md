@@ -1,31 +1,15 @@
 # ETHEREALISM — Repository Handoff Pointer
 
-**Current owner-designated working/review website:** https://etherealism-final.deed.page/
+**Current app root:** [etherealism-portfolio-takeover-project current state/](./etherealism-portfolio-takeover-project%20current%20state/)  
+**Current working website supplied by owner:** https://etherealism.deed.page/
 
-This repository root contains several historical and media folders. The current runnable website is **not** rooted here.
+## Required sequence
 
-## Read the authoritative project contract
+1. **Stage 1 — next AI:** re-obtain and verify the entire current functioning website from the committed source. Restore environment, dependencies, build and runtime; inspect every page, interaction and responsive state; compare with the live reference; document a reproducible baseline; wait for owner acceptance.
+2. **Stage 2 — subsequent AI:** receive the separate image-delivery repair prompt only after Stage 1 is accepted. Do not conflate this with baseline recovery.
 
-The active source and complete handoff live in:
+**Do not fix the known image-quality/original-delivery issue during Stage 1.** Do not redesign, optimise, refactor, alter media code/manifests/originals, create derivatives or deploy. The issue must be documented as deferred and handed to the later AI.
 
-**salim-bakhouch-portfolio- code _handoff Latest version/**
+Read the current folder's `HANDOFF.md`, `CONTINUATION.md`, `docs/CURRENT-STATE-ADDENDUM-2026-12-30.md` and `docs/IMAGE-DELIVERY-REPAIR-PROMPT.md`.
 
-- [Master handoff](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/HANDOFF.md)
-- [Project README](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/README.md)
-- [New-agent continuation prompt](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/CONTINUATION.md)
-- [Current project state](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/docs/PROJECT-STATE.md)
-- [Architecture](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/docs/ARCHITECTURE.md)
-- [Deployment instructions](./salim-bakhouch-portfolio-%20code%20_handoff%20Latest%20version/docs/DEPLOYMENT.md)
-
-Do not use this root-level handoff as a source of old build sizes, old deployment URLs, old file counts or previous source-folder instructions. Those historical claims have been superseded.
-
-## Takeover rules
-
-1. Open the current owner-designated URL in a real browser.
-2. Work only from the authoritative source folder.
-3. Read its HANDOFF.md and CONTINUATION.md before changing code.
-4. Reproduce the documented type-check and single-file build before editing.
-5. Preserve all original photographic masters, manifests, gallery geometry, interactions and the one-audio/one-background architecture.
-6. Do not redeploy, create a new hosting slug or change canonical metadata without explicit owner approval.
-
-The current canonical SEO metadata defect and all other open decisions are documented in the active source folder. Do not invent contact information, external screening links or credits.
+Original master media remains in repository-root media folders. Preserve it. Do not claim successful recovery, QA or deployment without evidence.
