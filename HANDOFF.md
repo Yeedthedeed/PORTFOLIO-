@@ -1,29 +1,15 @@
 # ETHEREALISM — Repository Handoff Pointer
 
-**Current takeover source:** [etherealism-portfolio-takeover-project current state/](./etherealism-portfolio-takeover-project%20current%20state/)
+**Current app root:** [etherealism-portfolio-takeover-project current state/](./etherealism-portfolio-takeover-project%20current%20state/)  
+**Current working website supplied by owner:** https://etherealism.deed.page/
 
-**Owner-supplied current working website (30 December 2026):** https://etherealism.deed.page/
+## Required sequence
 
-The repository root is not the application root. The current runnable application, source code, package configuration, documentation and continuation brief are inside the current takeover folder.
+1. **Stage 1 — next AI:** re-obtain and verify the entire current functioning website from the committed source. Restore environment, dependencies, build and runtime; inspect every page, interaction and responsive state; compare with the live reference; document a reproducible baseline; wait for owner acceptance.
+2. **Stage 2 — subsequent AI:** receive the separate image-delivery repair prompt only after Stage 1 is accepted. Do not conflate this with baseline recovery.
 
-## Required reading order
+**Do not fix the known image-quality/original-delivery issue during Stage 1.** Do not redesign, optimise, refactor, alter media code/manifests/originals, create derivatives or deploy. The issue must be documented as deferred and handed to the later AI.
 
-1. [Master handoff](./etherealism-portfolio-takeover-project%20current%20state/HANDOFF.md)
-2. [Continuation brief](./etherealism-portfolio-takeover-project%20current%20state/CONTINUATION.md)
-3. [Current-state addendum — read before code changes](./etherealism-portfolio-takeover-project%20current%20state/docs/CURRENT-STATE-ADDENDUM-2026-12-30.md)
-4. [Project state](./etherealism-portfolio-takeover-project%20current%20state/docs/PROJECT-STATE.md)
-5. [Architecture](./etherealism-portfolio-takeover-project%20current%20state/docs/ARCHITECTURE.md)
-6. [Deployment boundaries](./etherealism-portfolio-takeover-project%20current%20state/docs/DEPLOYMENT.md)
-7. [QA checklist](./etherealism-portfolio-takeover-project%20current%20state/docs/QA-CHECKLIST.md)
-8. [Changelog](./etherealism-portfolio-takeover-project%20current%20state/docs/CHANGELOG.md)
+Read the current folder's `HANDOFF.md`, `CONTINUATION.md`, `docs/CURRENT-STATE-ADDENDUM-2026-12-30.md` and `docs/IMAGE-DELIVERY-REPAIR-PROMPT.md`.
 
-## Takeover rules
-
-- Start from the current takeover folder, not the older November source folder or previous-version folder.
-- Repository-root media folders contain the original masters; preserve them in place.
-- The P0 image-quality/original-delivery issue remains open. Reproduce and diagnose it from actual browser network evidence and compare delivered pixels/dimensions against masters before implementation.
-- Preserve the finished visual identity, content, manifests, IDs, album order, sphere/ribbon geometry and one-audio/one-background architecture.
-- Re-run typecheck/build in the actual checkout; earlier build hashes and QA timings are historical baselines until reproduced.
-- Do not deploy or change hosting configuration without explicit owner approval.
-
-Never claim the image issue, tests, commit or deployment is complete without evidence.
+Original master media remains in repository-root media folders. Preserve it. Do not claim successful recovery, QA or deployment without evidence.
