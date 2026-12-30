@@ -1,5 +1,20 @@
 # CHANGELOG
 
+## 30 December 2026 — Current takeover snapshot and image incident reopened
+- Added the current takeover project snapshot under `etherealism-portfolio-takeover-project current state/` on GitHub `main`.
+- Added `docs/CURRENT-STATE-ADDENDUM-2026-12-30.md` to identify the current source folder, owner-supplied website URL, prior verification baselines and handover boundaries.
+- Updated the current folder's README, HANDOFF and CONTINUATION to make the next agent start from this snapshot and investigate the unresolved image-quality/original-delivery incident first.
+- Updated handover status, project state, deployment boundaries and QA checklist so prior image scheduler/preloading work is not misrepresented as a verified permanent fix.
+- Updated repository-root README and HANDOFF to point to the current takeover folder rather than the superseded November source folder.
+- No application source code, manifests, original media, build output or hosting configuration was changed in this documentation pass.
+- No production deployment was performed.
+- The owner's reported image issue remains OPEN; root cause and permanent fix require browser/network evidence and comparison against original masters.
+
+## 30 December 2026 — Prior project records (historical)
+The entries below preserve earlier implementation and deployment history. Their status claims are historical and must not override the current open incident recorded above.
+
+
+
 ## 30 December 2026 — Deployment to deed.page (live)
 - **Published** the verified build to https://etherealism.deed.page/ (deed.page API,
   slug `etherealism`, permanent, free plan, version v1) with the project's
