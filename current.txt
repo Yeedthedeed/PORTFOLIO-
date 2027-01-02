@@ -1,16 +1,53 @@
-You're right — my preview verification targeted 127.0.0.1:3000, not the externally accessible Arena URL. Let me establish the actual deployed state first.
+I'll start by establishing the real environment state — preview access, repository state, and what's actually serving.
 
 
-Running cd /app && echo "=== external URL from build_and_s… failed
-cd /app && echo "=== external URL from build_and_start ===" && echo "https://3000-iyca7p7b7q38wk9vyd3wp.e2b.app" && curl -s -o /tmp/ext.html -w "ext_status:%{http_code} size:%{size_download} time:%{time_total}\n" --max-time 40 "https://3000-iyca7p7b7q38wk9vyd3wp.e2b.app/" ; echo "--- local ---"; curl -s -o /tmp/loc.html -w "loc_status:%{http_code} size:%{size_download}\n" --max-time 20 http://127.0.0.1:3000/ ; sha256sum /tmp/ext.html /tmp/loc.html /app/etherealism/dist/index.html 2>/dev/null
-=== external URL from build_and_start ===
-https://3000-iyca7p7b7q38wk9vyd3wp.e2b.app
-ext_status:403 size:157 time:0.077319
---- local ---
-loc_status:000 size:0
-1bf167d4bd1a11aa9cafd26e66f674020fef58a4509f85e77f767b475172056a  /tmp/ext.html
-0e62d0fcea05e7cd2eeb8f997fd093e00d62057b107b94d94867fecf02bd62a8  /app/etherealism/dist/index.html
-Process exited with code 1
+Ran cd /app && echo "=== workspace ===" && ls && echo …
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
